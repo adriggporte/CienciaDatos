@@ -1,0 +1,48 @@
+[
+  {
+    "id_cliente": 1,
+    "nombre": "Ana García",
+    "email": "ana.garcia@ejemplo.com",
+    "edad": 32,
+    "ciudad": "Madrid",
+    "activo": true,
+    "gasto_total": 1450.50
+  },
+  {
+    "id_cliente": 2,
+    "nombre": "Carlos López",
+    "email": "carlos.lopez@ejemplo.com",
+    "edad": 45,
+    "ciudad": "Valencia",
+    "activo": true,
+    "gasto_total": 320.00
+  },
+  {
+    "id_cliente": 3,
+    "nombre": "Laura Martínez",
+    "email": "laura.martinez@ejemplo.com",
+    "edad": null,
+    "ciudad": "Barcelona",
+    "activo": false,
+    "gasto_total": 89.90
+  },
+  {
+    "id_cliente": 4,
+    "nombre": "David Sánchez",
+    "email": "david.sanchez@ejemplo.com",
+    "edad": 28,
+    "ciudad": "Sevilla",
+    "activo": true,
+    "gasto_total": 615.25
+  },
+  {
+    "id_cliente": 5,
+    "nombre": "Elena Ruiz",
+    "email": "elena.ruiz@ejemplo.com",
+    "edad": 39,
+    "ciudad": "Bilbao",
+    "activo": true,
+    "gasto_total": 2100.00
+  }
+]
+
