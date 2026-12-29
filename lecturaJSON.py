@@ -6,7 +6,7 @@ import  pandas as pd
 # meta="" Que sería los datos que si estan bien que qusieramos mantener en cada fila
 df = pd.read_json("clientes.JSON")
 print(df)
-
+print(df.head(1))
 # JSON anidado -> aplanar a columnas con json_normalize
 registros = [
     {"id": 1, "perfil": {"ciudad": "Madrid", "edad": 34}},
